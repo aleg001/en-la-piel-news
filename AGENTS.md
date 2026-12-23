@@ -122,6 +122,15 @@ Si el conector no permite subir imágenes, publica la noticia sin `captura` y av
    > Publicada: **Medio Tal**, «Titular de la nota» (28 dic 2026, español). Ya se ve en el sitio.
    > Sin dato: el país. La miniatura salió bien.
 
+#### Por qué tarda en verse
+
+Que una noticia tarde en aparecer no significa que el commit falló. Hay dos esperas:
+
+- **GitHub** tarda unos 5 minutos en entregar la lista nueva.
+- **El navegador** guarda la lista 30 minutos. Quien ya había abierto el sitio puede seguir viendo la anterior hasta que pase ese tiempo y recargue. En total, unos 35 minutos como máximo.
+
+Por eso, comprueba siempre en una ventana privada o sesión limpia **nueva**, también al revisar por segunda vez. Una pestaña abierta no se actualiza sola: hay que recargarla.
+
 Si una búsqueda no encontró nada nuevo, no hagas ningún commit.
 
 ## 4. Campos
