@@ -1,4 +1,17 @@
 {
   "actualizado": "2026-12-23",
-  "noticias": []
+  "noticias": [
+    {
+      "id": "venezuela_sinfonica",
+      "enlace": "https://venezuelasinfonica.com/ale-gomez-y-sebastian-matez-presentan-la-balada-pop-en-la-piel/",
+      "titulo": "Ale Gómez y Sebastián Matez presentan la balada pop «En la Piel»",
+      "medio": "Venezuela Sinfónica",
+      "fecha": "2026-12-23T06:47:54-04:00",
+      "idioma": "es",
+      "pais": "Venezuela",
+      "autor": "Redacción VS",
+      "tipo": "NewsArticle",
+      "captura": "capturas/venezuela_sinfonica.webp"
+    }
+  ]
 }
