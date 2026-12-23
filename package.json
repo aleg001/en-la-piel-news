@@ -1,0 +1,12 @@
+{
+  "name": "en-la-piel-news",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "agregar": "node scripts/noticias.mjs",
+    "preparar": "node scripts/noticias.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
