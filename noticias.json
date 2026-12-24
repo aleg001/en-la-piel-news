@@ -1,6 +1,17 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "noticias": [
+    {
+      "id": "el_gobierno_musical",
+      "enlace": "https://elgobiernomusical.net/noticias/ale-gomez-sebastian-matez-en-la-piel/",
+      "titulo": "ALE GÓMEZ Y SEBASTIÁN MATEZ CONVIERTEN UNA DESPEDIDA EN BALADA CON «EN LA PIEL»",
+      "medio": "El Gobierno Musical",
+      "fecha": "2026-12-24",
+      "idioma": "es",
+      "autor": "Redacción El Gobierno Musical",
+      "tipo": "NewsArticle",
+      "captura": "capturas/el_gobierno_musical.webp"
+    },
     {
       "id": "venezuela_sinfonica",
       "enlace": "https://venezuelasinfonica.com/ale-gomez-y-sebastian-matez-presentan-la-balada-pop-en-la-piel/",
