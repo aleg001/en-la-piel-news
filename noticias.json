@@ -2,6 +2,18 @@
   "actualizado": "2026-12-24",
   "noticias": [
     {
+      "id": "colormusic",
+      "enlace": "https://www.colormusic.cl/blog/musica/lanzamientos/ale-gomez-y-sebastian-matez-lanzan-la-balada-pop-en-la-piel/",
+      "titulo": "Ale Gómez y Sebastián Matez lanzan la balada pop «En la Piel»",
+      "medio": "ColorMusic",
+      "fecha": "2026-12-24",
+      "idioma": "es",
+      "pais": "Chile",
+      "autor": "Redacción ColorMusic",
+      "tipo": "NewsArticle",
+      "captura": "capturas/colormusic.webp"
+    },
+    {
       "id": "el_gobierno_musical",
       "enlace": "https://elgobiernomusical.net/noticias/ale-gomez-sebastian-matez-en-la-piel/",
       "titulo": "ALE GÓMEZ Y SEBASTIÁN MATEZ CONVIERTEN UNA DESPEDIDA EN BALADA CON «EN LA PIEL»",
