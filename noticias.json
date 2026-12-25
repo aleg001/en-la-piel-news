@@ -1,6 +1,17 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "noticias": [
+    {
+      "id": "seven_rock_radio",
+      "enlace": "https://www.sevenrockradio.com/2026/12/24/ale-gomez-lanza-en-la-piel-bajo-phantom-records",
+      "titulo": "Ale Gómez lanza \"En la Piel\" bajo Phantom Records",
+      "medio": "Seven Rock Radio",
+      "fecha": "2026-12-24",
+      "idioma": "es",
+      "pais": "Chile",
+      "autor": "Redacción Seven Rock Radio",
+      "captura": "capturas/seven_rock_radio.webp"
+    },
     {
       "id": "colormusic",
       "enlace": "https://www.colormusic.cl/blog/musica/lanzamientos/ale-gomez-y-sebastian-matez-lanzan-la-balada-pop-en-la-piel/",
