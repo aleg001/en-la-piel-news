@@ -1,6 +1,16 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "noticias": [
+    {
+      "id": "dequeruza",
+      "enlace": "https://dequeruza.ar/ale-gomez-y-sebastian-matez-presentan-en-la-piel/",
+      "titulo": "Ale Gómez y Sebastián Matez presentan «En la Piel»",
+      "medio": "DeQueruza.ar",
+      "fecha": "2026-12-26T10:57:19-03:00",
+      "idioma": "es",
+      "pais": "Argentina",
+      "captura": "capturas/dequeruza.webp"
+    },
     {
       "id": "seven_rock_radio",
       "enlace": "https://www.sevenrockradio.com/2026/12/24/ale-gomez-lanza-en-la-piel-bajo-phantom-records",
