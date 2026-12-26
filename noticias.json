@@ -2,6 +2,19 @@
   "actualizado": "2026-12-26",
   "noticias": [
     {
+      "id": "venezuela_sinfonica_2",
+      "enlace": "https://www.instagram.com/p/DhTJJusCbdK/",
+      "medio": "Venezuela Sinfónica",
+      "perfil": "https://www.instagram.com/vzlasinfonica/",
+      "fecha": "2026-12-23T13:16:22-04:00",
+      "idioma": [
+        "es"
+      ],
+      "pais": "Venezuela",
+      "captura": "capturas/venezuela_sinfonica_2.webp",
+      "alt": "Los músicos de «En la Piel» reunidos en Phantom Records, en la fotografía publicada por Venezuela Sinfónica."
+    },
+    {
       "id": "diario_raices",
       "enlace": "https://diarioraices.cl/una-noche-de-viernes-un-piano-y-tres-amigos-desde-guatemala-nace-una-cancion-sobre-aquellos-que-se-marchan-pero-nunca-terminan-de-irse/",
       "titulo": "Una noche de viernes, un piano y tres amigos: Desde Guatemala nace una canción sobre aquellos que se marchan, pero nunca terminan de irse",
