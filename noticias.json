@@ -2,6 +2,16 @@
   "actualizado": "2026-12-26",
   "noticias": [
     {
+      "id": "diario_raices",
+      "enlace": "https://diarioraices.cl/una-noche-de-viernes-un-piano-y-tres-amigos-desde-guatemala-nace-una-cancion-sobre-aquellos-que-se-marchan-pero-nunca-terminan-de-irse/",
+      "titulo": "Una noche de viernes, un piano y tres amigos: Desde Guatemala nace una canción sobre aquellos que se marchan, pero nunca terminan de irse",
+      "medio": "Diario Raíces",
+      "fecha": "2026-12-26",
+      "idioma": "es",
+      "pais": "Chile",
+      "captura": "capturas/diario_raices.webp"
+    },
+    {
       "id": "dequeruza",
       "enlace": "https://dequeruza.ar/ale-gomez-y-sebastian-matez-presentan-en-la-piel/",
       "titulo": "Ale Gómez y Sebastián Matez presentan «En la Piel»",
