@@ -2,6 +2,17 @@
   "actualizado": "2026-12-26",
   "noticias": [
     {
+      "id": "cometa_sonoro",
+      "enlace": "https://cometasonoro.com/noticias/ale-gomez-y-sebastian-matez-presentan-la-balada-pop-en-la-piel/",
+      "titulo": "Ale Gómez y Sebastián Matez presentan la balada pop En la Piel",
+      "medio": "Cometa Sonoro",
+      "fecha": "2026-12-26T19:10:00+00:00",
+      "idioma": "es",
+      "pais": "España",
+      "autor": "Cometa Sonoro",
+      "captura": "capturas/cometa_sonoro.webp"
+    },
+    {
       "id": "venezuela_sinfonica_2",
       "enlace": "https://www.instagram.com/p/DhTJJusCbdK/",
       "medio": "Venezuela Sinfónica",
