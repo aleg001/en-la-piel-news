@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "noticias": [
+    {
+      "id": "revista_de_los_jaivas",
+      "enlace": "https://revistadelosjaivas.com/ale-gomez-y-sebastian-matez-en-la-piel/",
+      "titulo": "Ale Gómez y Sebastián Matez, «En la Piel»",
+      "medio": "Revista de Los Jaivas",
+      "fecha": "2026-12-27T18:49:33+00:00",
+      "idioma": "es",
+      "pais": "Chile",
+      "autor": "Chaskipress",
+      "tipo": "Article",
+      "captura": "capturas/revista_de_los_jaivas.webp"
+    },
     {
       "id": "cometa_sonoro",
       "enlace": "https://cometasonoro.com/noticias/ale-gomez-y-sebastian-matez-presentan-la-balada-pop-en-la-piel/",
