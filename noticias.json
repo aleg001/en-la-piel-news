@@ -2,6 +2,48 @@
   "actualizado": "2026-12-28",
   "noticias": [
     {
+      "id": "notizie_dal_palco_2",
+      "enlace": "https://x.com/notiziedalpalco/status/2137641573420523902",
+      "titulo": "Ale Gómez e Sebastián Matez, «En la Piel» dal Guatemala",
+      "medio": "Notizie dal Palco",
+      "fecha": "2026-12-28",
+      "idioma": "it",
+      "pais": "Italia",
+      "captura": "capturas/notizie_dal_palco_2.webp",
+      "nota": {
+        "es": "Publicación en X.",
+        "en": "Post on X."
+      }
+    },
+    {
+      "id": "21noticias_2",
+      "enlace": "https://x.com/21noticiascom/status/2137537839298412658",
+      "titulo": "Nuevo lanzamiento desde Guatemala: “En la Piel”, de Ale Gómez y Sebastián Matez",
+      "medio": "21Noticias",
+      "fecha": "2026-12-28",
+      "idioma": "es",
+      "pais": "España",
+      "captura": "capturas/21noticias_2.webp",
+      "nota": {
+        "es": "Publicación en X.",
+        "en": "Post on X."
+      }
+    },
+    {
+      "id": "dequeruza_2",
+      "enlace": "https://x.com/dequeruza_ar/status/2136823809810354560",
+      "titulo": "Ale Gómez y Sebastián Matez presentan «En la Piel»",
+      "medio": "DeQueruza.ar",
+      "fecha": "2026-12-26",
+      "idioma": "es",
+      "pais": "Argentina",
+      "captura": "capturas/dequeruza_2.webp",
+      "nota": {
+        "es": "Publicación en X.",
+        "en": "Post on X."
+      }
+    },
+    {
       "enlace": "https://notiziedalpalco.com/2026/12/28/ale-gomez-e-sebastian-matez-en-la-piel-dal-guatemala/",
       "titulo": "Ale Gómez e Sebastián Matez, «En la Piel» dal Guatemala",
       "medio": "Notizie dal Palco",
