@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "noticias": [
+    {
+      "id": "21noticias",
+      "enlace": "https://21noticias.com/2026/12/28/nuevo-lanzamiento-desde-guatemala-en-la-piel-de-ale-gomez-y-sebastian-matez/",
+      "titulo": "Nuevo lanzamiento desde Guatemala: “En la Piel”, de Ale Gómez y Sebastián Matez",
+      "medio": "21Noticias",
+      "fecha": "2026-12-28T06:00:00+01:00",
+      "idioma": "es",
+      "pais": "España",
+      "autor": "Antía Estrada",
+      "tipo": "NewsArticle",
+      "captura": "capturas/21noticias.webp"
+    },
     {
       "id": "cr_indie",
       "enlace": "https://www.cr-indie.com/post/ale-g%C3%B3mez-y-sebasti%C3%A1n-matez-estrenan-la-balada-pop-en-la-piel",
