@@ -2,6 +2,32 @@
   "actualizado": "2026-12-28",
   "noticias": [
     {
+      "id": "el_magazine_gt",
+      "enlace": "https://www.instagram.com/p/DhgIxsMxgTp/",
+      "medio": "El Magazine GT",
+      "perfil": "https://www.instagram.com/elmagazinegt/",
+      "fecha": "2026-12-28",
+      "idioma": [
+        "es"
+      ],
+      "pais": "Guatemala",
+      "captura": "capturas/el_magazine_gt.webp",
+      "alt": "Ale Gómez toca el piano mientras Sebastián Matez canta, en una imagen de El Magazine GT."
+    },
+    {
+      "id": "cr_indie_2",
+      "enlace": "https://www.instagram.com/p/DhfuMIplt7z/",
+      "medio": "CR Indie",
+      "perfil": "https://www.instagram.com/cr_indie/",
+      "fecha": "2026-12-28",
+      "idioma": [
+        "es"
+      ],
+      "pais": "Costa Rica",
+      "captura": "capturas/cr_indie_2.webp",
+      "alt": "Ale Gómez y Sebastián Matez interpretan «En la Piel» al piano y la voz, en una imagen de CR Indie."
+    },
+    {
       "id": "21noticias",
       "enlace": "https://21noticias.com/2026/12/28/nuevo-lanzamiento-desde-guatemala-en-la-piel-de-ale-gomez-y-sebastian-matez/",
       "titulo": "Nuevo lanzamiento desde Guatemala: “En la Piel”, de Ale Gómez y Sebastián Matez",
