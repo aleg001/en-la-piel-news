@@ -2,6 +2,18 @@
   "actualizado": "2026-12-28",
   "noticias": [
     {
+      "id": "suis_nous",
+      "enlace": "https://suis-nous.com/ale-gomez-et-sebastian-matez-deux-musiciens-du-guatemala-presentent-en-la-piel/",
+      "titulo": "Ale Gómez et Sebastián Matez, deux musiciens du Guatemala, présentent « En la Piel »",
+      "medio": "Suis-Nous",
+      "fecha": "2026-12-28T23:00:45+01:00",
+      "idioma": "fr",
+      "pais": "Francia",
+      "autor": "Pierre",
+      "tipo": "NewsArticle",
+      "captura": "capturas/suis_nous.webp"
+    },
+    {
       "id": "notizie_dal_palco_2",
       "enlace": "https://x.com/notiziedalpalco/status/2137641573420523902",
       "titulo": "Ale Gómez e Sebastián Matez, «En la Piel» dal Guatemala",
