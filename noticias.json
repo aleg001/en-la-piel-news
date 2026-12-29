@@ -1,6 +1,17 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "noticias": [
+    {
+      "id": "international_underground_scene",
+      "enlace": "https://internationalundergroundscene.com/features/artist-spotlight-guatemala-ale-gomez-sebastian-matez-en-la-piel.html",
+      "titulo": "Ale Gómez & Sebastián Matez, Guatemala",
+      "medio": "International Underground Scene (IUS)",
+      "fecha": "2026-12-29",
+      "idioma": "en",
+      "pais": "Estados Unidos",
+      "tipo": "NewsArticle",
+      "captura": "capturas/international_underground_scene.webp"
+    },
     {
       "id": "suis_nous",
       "enlace": "https://suis-nous.com/ale-gomez-et-sebastian-matez-deux-musiciens-du-guatemala-presentent-en-la-piel/",
