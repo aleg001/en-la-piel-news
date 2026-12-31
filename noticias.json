@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-31",
   "noticias": [
+    {
+      "id": "radio_barnachea",
+      "enlace": "https://radiobarnachea.cl/noticias/ale-gomez-sebastian-matez-en-la-piel-guatemala",
+      "titulo": "De una noche entre amigos a 7 sesiones de estudio: la historia de «En la Piel», de Ale Gómez y Sebastián Matez",
+      "medio": "Radio Barnachea",
+      "fecha": "2026-12-31T17:59:37+00:00",
+      "idioma": "es",
+      "pais": "Chile",
+      "autor": "Natanael Barnachea",
+      "tipo": "NewsArticle",
+      "captura": "capturas/radio_barnachea.webp"
+    },
     {
       "id": "international_underground_scene",
       "enlace": "https://internationalundergroundscene.com/features/artist-spotlight-guatemala-ale-gomez-sebastian-matez-en-la-piel.html",
