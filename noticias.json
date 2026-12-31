@@ -2,6 +2,19 @@
   "actualizado": "2026-12-31",
   "noticias": [
     {
+      "id": "radio_barnachea_2",
+      "enlace": "https://www.instagram.com/p/Dhn1BEBEVkI/",
+      "medio": "Radio Barnachea",
+      "perfil": "https://www.instagram.com/radiobarnachea/",
+      "fecha": "2026-12-31T18:04:21+00:00",
+      "idioma": [
+        "es"
+      ],
+      "pais": "Chile",
+      "captura": "capturas/radio_barnachea_2.webp",
+      "alt": "Ale Gómez al teclado y Sebastián Matez en la fotografía del carrusel publicado por Radio Barnachea."
+    },
+    {
       "id": "radio_barnachea",
       "enlace": "https://radiobarnachea.cl/noticias/ale-gomez-sebastian-matez-en-la-piel-guatemala",
       "titulo": "De una noche entre amigos a 7 sesiones de estudio: la historia de «En la Piel», de Ale Gómez y Sebastián Matez",
