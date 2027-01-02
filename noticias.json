@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "noticias": [
+    {
+      "id": "bluesbunny",
+      "enlace": "https://bluesbunny.com/short-cuts/shortcutID/3128/xmps/11108",
+      "titulo": "En la Piel by Ale Gómez & Sebastián Matez",
+      "medio": "Bluesbunny",
+      "fecha": "2026-12-30",
+      "idioma": "en",
+      "pais": "Reino Unido",
+      "autor": "Bluesbunny",
+      "resena": true,
+      "captura": "capturas/bluesbunny.webp"
+    },
     {
       "id": "radio_barnachea_2",
       "enlace": "https://www.instagram.com/p/Dhn1BEBEVkI/",
