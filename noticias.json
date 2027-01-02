@@ -1,6 +1,21 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "noticias": [
+    {
+      "id": "radio_barnachea_3",
+      "enlace": "https://radiobarnachea.cl/noticias/radio-barnachea-resumen-2026-nacimiento-feliz-2027",
+      "titulo": "Así sonó nuestro 2026 en Radio Barnachea",
+      "medio": "Radio Barnachea",
+      "fecha": "2026-12-31",
+      "idioma": "es",
+      "pais": "Chile",
+      "autor": "Natanael Barnachea",
+      "nota": {
+        "es": "Mención de «En la Piel» en el resumen editorial de 2026.",
+        "en": "A mention of «En la Piel» in the 2026 editorial roundup."
+      },
+      "captura": "capturas/radio_barnachea_3.webp"
+    },
     {
       "id": "bluesbunny",
       "enlace": "https://bluesbunny.com/short-cuts/shortcutID/3128/xmps/11108",
